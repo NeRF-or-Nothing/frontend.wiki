@@ -49,6 +49,6 @@ The application uses Three.js and React Three Fiber for rendering 3D scenes. The
 
 For more detailed information on specific aspects of the architecture, please refer to the following pages:
 
-- [Component Guide](./Component-Guide.md)
-- [State Management](./State-Management.md)
-- [API Integration](./API-Integration.md)
+- [Component Guide](./Component-Guide)
+- [State Management](./State-Management)
+- [API Integration](./API-Integration)
