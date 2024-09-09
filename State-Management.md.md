@@ -4,7 +4,8 @@ NeRF-or-Nothing uses React's Context API for global state management, primarily 
 
 ## AuthContext
 
-The main state management solution is implemented in `AuthContext.tsx`.
+The main state management solution is implemented in `AuthContext.tsx`. Try to avoid integrating global state
+into components unless absolutely necessary.
 
 Key features:
 - Manages user authentication state
