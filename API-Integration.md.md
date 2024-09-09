@@ -15,10 +15,16 @@ Key features:
 
 1. `fetchLogin`: Handles user login
 2. `fetchRegister`: Handles user registration
-3. `fetchPostVideo`: Uploads a video for scene creation
-4. `fetchSceneMetadata`: Retrieves metadata for a scene
-5. `fetchSceneOutput`: Fetches the output data for a scene
-6. `fetchUserSceneHistory`: Retrieves the user's scene history
+3. `fetchChangeUsername`: Handles username change
+4. `fetchChangePassword`: Handles password change
+5. `FetchDeleteAccount`: Handles account deletion
+6. `FetchDeleteScene`: Handles a single scene deletion
+7. `fetchPostVideo`: Uploads a video for scene creation
+8. `fetchSceneMetadata`: Retrieves metadata for a scene
+9. `fetchSceneName`: Retries scene name
+10. `fetchScenethumbnail`: Fetches a single image representing the trained scene
+11. `fetchSceneOutput`: Fetches the output data for a scene
+12. `fetchUserSceneHistory`: Retrieves the user's scene history
 
 ## Authentication
 
